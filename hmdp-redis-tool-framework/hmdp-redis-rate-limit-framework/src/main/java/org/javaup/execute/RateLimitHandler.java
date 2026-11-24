@@ -8,5 +8,11 @@ import org.javaup.ratelimit.extension.RateLimitScene;
  **/
 public interface RateLimitHandler {
    
+    /**
+     * 执行限流
+     * @param voucherId 优惠券id
+     * @param userId 用户id
+     * @param scene 限流参数
+     * */
     void execute(Long voucherId, Long userId, RateLimitScene scene);
 }
